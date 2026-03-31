@@ -12,11 +12,14 @@ export default function Header() {
       <div className="max-w-[1170px] mx-auto py-8 lg:py-12">
         <nav className="flex items-center justify-between">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-1">
-            <span className="text-[#181e4b] text-2xl lg:text-[28px] font-bold tracking-tight">
-              Jadoo
-            </span>
-            <span className="text-[#f1a501] text-2xl lg:text-[28px] font-bold">.</span>
+          <Link href="/" className="flex items-center">
+            <Image
+              src="/assets/images/Logo.png"
+              alt="Jadoo logo"
+              width={96}
+              height={28}
+              priority
+            />
           </Link>
 
           {/* Desktop Navigation */}
