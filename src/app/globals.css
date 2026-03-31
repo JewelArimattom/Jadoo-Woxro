@@ -1,26 +1,51 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-primary-orange: #df6951;
+  --color-primary-yellow: #f1a501;
+  --color-primary-purple: #6246e5;
+  --color-dark-navy: #181e4b;
+  --color-dark-blue: #14183e;
+  --color-text-gray: #5e6282;
+  --color-text-dark: #212832;
+  --color-text-muted: #84829a;
+  --color-text-light: #686d77;
+  --color-black: #080809;
+  --color-white: #ffffff;
+  --color-light-gray: #e5e5e5;
+  --color-light-purple: #dfd7f9;
+  --color-light-yellow: #fff1da;
+  --color-teal: #006380;
+  --color-gradient-start: #ff946d;
+  --color-gradient-end: #ff7d68;
+  
+  --font-poppins: var(--font-poppins);
+  --font-volkhov: var(--font-volkhov);
+  --font-open-sans: var(--font-open-sans);
+  --font-google-sans: var(--font-google-sans);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+  color: #212832;
+  overflow-x: hidden;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px);
+  }
+  25% {
+    transform: translateY(-20px) translateX(10px);
+  }
+  50% {
+    transform: translateY(-10px) translateX(-15px);
+  }
+  75% {
+    transform: translateY(-25px) translateX(5px);
+  }
 }
